@@ -1,1 +1,1 @@
-# Welcome to ICG2020 Project A Resport
+# Welcome to ICG2020 Project A Report
